@@ -1,0 +1,16 @@
+﻿{
+  "Name": "EmployeeDetails",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "JW22vtQqrk6Af7A_AgGdyA",
+  "Reference": "N3UgvtFP-kGH5Lc6wixJLQ/JW22vtQqrk6Af7A_AgGdyA",
+  "ParentRef": "N3UgvtFP-kGH5Lc6wixJLQ/EYMBA1nqwUWzfDkOsRsTKg",
+  "Created": "2025-08-05T15:08:12.5195178Z",
+  "Updated": "2025-08-05T15:10:49.6541321Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

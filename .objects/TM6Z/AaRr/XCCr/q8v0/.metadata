@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Students",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "q8v0batqVECL8Fk70xmpJA",
+  "Reference": "N3UgvtFP-kGH5Lc6wixJLQ/q8v0batqVECL8Fk70xmpJA",
+  "ParentRef": "N3UgvtFP-kGH5Lc6wixJLQ/XCCrvET7j0qUny47fbQB2g",
+  "Created": "2025-08-05T15:08:12.2303365Z",
+  "Updated": "2025-08-05T15:08:12.2303365Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

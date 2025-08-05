@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Log Out",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "kW5DiNPXPUWKP-fttB70GA",
+  "Reference": "N3UgvtFP-kGH5Lc6wixJLQ/kW5DiNPXPUWKP-fttB70GA",
+  "ParentRef": "N3UgvtFP-kGH5Lc6wixJLQ/EYMBA1nqwUWzfDkOsRsTKg",
+  "Created": "2025-08-05T15:08:12.5531594Z",
+  "Updated": "2025-08-05T15:08:12.5531594Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

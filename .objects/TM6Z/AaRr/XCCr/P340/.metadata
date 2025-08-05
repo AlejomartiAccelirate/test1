@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Employees",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "P34035G0rkqdmylhYygUmw",
+  "Reference": "N3UgvtFP-kGH5Lc6wixJLQ/P34035G0rkqdmylhYygUmw",
+  "ParentRef": "N3UgvtFP-kGH5Lc6wixJLQ/XCCrvET7j0qUny47fbQB2g",
+  "Created": "2025-08-05T15:08:12.3116748Z",
+  "Updated": "2025-08-05T15:08:12.3116748Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
